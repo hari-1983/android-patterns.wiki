@@ -10,6 +10,6 @@ This is similar to Google's approach with their Play Services library. Initially
 
 Currently android-patterns supports the following packages of functionality:
 
-1. Workflow: Workflow is a single flow of work to be done. This involves accessing local storage, opening activities, and whatever needs to be done under a particular flow of work. A workflow can be started by an application, an activity or by another workflow. After a flow completes its functionality, it notifies the status to a listener.
+1. Workflow: Workflow is a single flow of work to be done. This involves accessing local storage, opening activities, and whatever needs to be done under a particular flow of work. A workflow can be started by an application, an activity or by another workflow. After a flow completes its functionality, it notifies the status to a listener. Workflows can be synchronous or asynchronous.
 
-2. Network: This contains all the functionality needed to communicate over HTTP protocol. It supports GET, POST, PUT and DELETE. To POST data, one can use URL encoded data to post text content or multipart data to upload files. There are listener callbacks to notify success, failure, network status, download progress and timeouts.
+2. Network: This contains all the functionality needed to communicate over HTTP protocol. It supports GET, POST, PUT and DELETE. To POST data, one can use URL encoded data to post text content or multipart data to upload files. There are listener callbacks to notify success, failure, network status, download progress and timeouts. The Network package depends on the Workflow package and internally uses workflow model to do network requests in the background.
